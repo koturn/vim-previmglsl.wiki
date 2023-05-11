@@ -1,1 +1,1 @@
-Welcome to the vim-previmglsl wiki!
+[![images/previmglsl-example.gif](images/previmglsl-example.gif)](images/previmglsl-example.gif "images/previmglsl-example.gif")
